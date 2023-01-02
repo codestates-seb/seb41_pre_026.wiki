@@ -12,6 +12,30 @@
 | 진희주  | ![image](https://user-images.githubusercontent.com/110888559/210197759-4f11cfb4-d883-4b7b-933b-fbab3f2218b4.png)  | 백엔드 | 전예린  | ![image](https://user-images.githubusercontent.com/110888559/210197772-1cd94ed5-b7d3-43ce-a651-d848218b2c3a.png)  | 프론트엔드 |
 | 김혜인  | ![image](https://user-images.githubusercontent.com/110888559/210197781-044a3b74-e1db-473a-a7ff-20441ce243c4.png)  | 백엔드 | 권해정  | 아들  | 프론트엔드 |
 
+### 기능
+
+
+### 사용자 매뉴얼
+
+
+### 개발자 매뉴얼
+
+
+### 📚사용된 기술
+
+<div align=center> 
+  <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white"> 
+  <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
+  <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"> 
+<br>
+
+  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-adge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white">  
+  <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"> 
+  <img src="https://img.shields.io/badge/spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"> 
+  <img src="https://img.shields.io/badge/amazonaws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"> 
+
+
 
 
 
