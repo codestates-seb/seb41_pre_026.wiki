@@ -7,6 +7,7 @@
 </p>
 </br>
 <h3 align="center"> StackOverflow Clone </h3>
+<br>
 
 
 ### 📂Project Information
@@ -23,6 +24,8 @@
 <br>
 
 ### 👨‍👩‍👧‍👦 Team
+<br>
+
 | 김태현<br>(BE, 팀장) | 이민훈<br>(FE,부팀장) | 진희주<br>(BE) | 김혜인<br>(BE) | 전예린<br>(FE) | 권해정<br>(FE) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | <img alt="김태현" src="https://user-images.githubusercontent.com/96982575/210198376-8791b7b8-ceda-4248-a8b9-e820d7a68966.jpg" height="100" width="100"> | <img alt="이민훈" src="https://user-images.githubusercontent.com/96982575/210198509-d3b3be53-0542-4f01-9b4b-a34d5f4251de.jpg" height="100" width="100"> | <img alt="진희주" src="https://user-images.githubusercontent.com/96982575/210198379-c536d038-bf25-4bce-bd67-1e057626bddf.jpg" height="100" width="100"> | <img alt="김혜인" src="https://user-images.githubusercontent.com/96982575/210198512-645a7014-5d90-4f4d-83d8-ac644aa4c05c.png" height="100" width="100"> | <img alt="전예린" src="https://user-images.githubusercontent.com/96982575/210198515-b8223c5b-e652-42e9-92f5-08dba32fb832.jpeg" height="100" width="100"> |
@@ -33,6 +36,8 @@
 
 ### 📊Database ERD
 
+<br>
+
 > 데이터 테이블은 다음과 같이 설정했습니다.
 
 ![Untitled](https://user-images.githubusercontent.com/110888559/210211757-f987c4a5-30ad-48e5-92ba-af4791b7457b.png)
@@ -42,6 +47,8 @@
 
 
 ### 📖API Document
+
+<br>
 
 > API 문서는 다음의 링크에서 확인 가능합니다.
 
@@ -77,6 +84,7 @@
 <br>
 
 ### 📚Tech Stacks
+
 <br>
 
 <div align=center> 
