@@ -17,6 +17,17 @@
 <br>
 
 ### 기능
+>Member
+
+<br>
+
+>Question
+
+<br>
+
+>Answer
+
+<br>
 
 <br>
 
@@ -29,6 +40,7 @@
 <br>
 
 ### 📚사용된 기술
+<br>
 
 <div align=center> 
   <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white"> 
