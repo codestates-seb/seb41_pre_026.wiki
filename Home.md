@@ -1,4 +1,4 @@
-### 프로젝트 소개
+### 📂Project Information
 
 > 코드스테이츠 SEB_41기 26조의 Stackoverflow clone coding입니다.
 
@@ -8,17 +8,16 @@
 
 <br>
 
-### 팀원 소개
-
-| 이름   | 사진  | 파트 | 이름 | 사진 | 파트 |
-| ----- | ---- | --- | ----- | ---- | --- |
-| 김태현  | ![image](https://user-images.githubusercontent.com/110888559/210197725-4e3f6a97-7c62-46ad-a467-91ba86e774c9.png)  | 백엔드 | 이민훈  | ![image](https://user-images.githubusercontent.com/110888559/210197697-db4fe4a5-892f-466a-97d8-9b6674716440.png) | 프론트엔드 |
-| 진희주  | ![image](https://user-images.githubusercontent.com/110888559/210197759-4f11cfb4-d883-4b7b-933b-fbab3f2218b4.png)  | 백엔드 | 전예린  | ![image](https://user-images.githubusercontent.com/110888559/210197772-1cd94ed5-b7d3-43ce-a651-d848218b2c3a.png)  | 프론트엔드 |
-| 김혜인  | ![image](https://user-images.githubusercontent.com/110888559/210197781-044a3b74-e1db-473a-a7ff-20441ce243c4.png)  | 백엔드 | 권해정  | 아들  | 프론트엔드 |
+### 👨‍👩‍👧‍👦 Team
+| 김태현<br>(BE, 팀장) | 이민훈<br>(FE,부팀장) | 진희주<br>(BE) | 김혜인<br>(BE) | 전예린<br>(FE) | 권해정<br>(FE) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| <img alt="김태현" src="https://user-images.githubusercontent.com/96982575/210198376-8791b7b8-ceda-4248-a8b9-e820d7a68966.jpg" height="100" width="100"> | <img alt="이민훈" src="https://user-images.githubusercontent.com/96982575/210198509-d3b3be53-0542-4f01-9b4b-a34d5f4251de.jpg" height="100" width="100"> | <img alt="진희주" src="https://user-images.githubusercontent.com/96982575/210198379-c536d038-bf25-4bce-bd67-1e057626bddf.jpg" height="100" width="100"> | <img alt="김혜인" src="https://user-images.githubusercontent.com/96982575/210198512-645a7014-5d90-4f4d-83d8-ac644aa4c05c.png" height="100" width="100"> | <img alt="전예린" src="https://user-images.githubusercontent.com/96982575/210198515-b8223c5b-e652-42e9-92f5-08dba32fb832.jpeg" height="100" width="100"> |
+| [@taebong98](https://github.com/Gwanghyun-Jeon) |    [@lmimoh](https://github.com/nuuco) | [@jinhuiju](https://github.com/CHOHYUNHWA) | [@gimhae-person](https://github.com/EstelleYU) | [@sweetyr928](https://github.com/bytenari) | [@dongrri22](https://github.com/bytenari)
+|<p align="left">- Question CRUD기능 <br/> - AWS(EC2,RDS) <br/> - 배포환경 구축 </p>|<p align="left">- 디자인 담당 <br/>- 기타 반응형 작업 </p>|<p align="left">- Answer CRUD 기능 <br/>- AWS(EC2,RDS)<br/> - 배포환경 구축 </p>|<p align="left"> <br/>- Member CRUD 기능 <br/> - JWT 적용 <br/>- AWS(EC2,RDS) <br/> - 배포환경 구축 </p>|<p align="left">- 룸 CRUD 기능<br/>- 룸 관련 제한 기능<br/>- 날씨 외부 API</p>|
 
 <br>
 
-### 기능
+### 🔍Functions
 >Member
 - 회원 가입
 - 회원 정보 수정
@@ -47,17 +46,7 @@
 
 <br>
 
-<br>
-
-### 사용자 매뉴얼
-
-<br>
-
-### 개발자 매뉴얼
-
-<br>
-
-### 📚사용된 기술
+### 📚Tech Stacks
 <br>
 
 <div align=center> 
