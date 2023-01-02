@@ -45,7 +45,7 @@
 
 ![Untitled](https://user-images.githubusercontent.com/110888559/210211757-f987c4a5-30ad-48e5-92ba-af4791b7457b.png)
 
-현재는 vote테이블을 분리하지 않고 구현해 중복 투표가 가능합니다.
+현재는 vote테이블을 분리하지 않고 구현해 중복 투표가 가능합니다. <br>
 회원의 중복투표를 막기 위해 설계한 question_vote, answer_vote 테이블은 구현 진행 중에 있습니다.
 
 <br>
