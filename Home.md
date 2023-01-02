@@ -16,6 +16,9 @@
 |<p align="left">- Question CRUD기능 <br/> - AWS(EC2,RDS) <br/> - 배포환경 구축 </p>|<p align="left">- 디자인 담당 <br/>- 기타 반응형 작업 </p>|<p align="left">- Answer CRUD 기능 <br/>- AWS(EC2,RDS)<br/> - 배포환경 구축 </p>|<p align="left"> <br/>- Member CRUD 기능 <br/> - JWT 적용 <br/>- AWS(EC2,RDS) <br/> - 배포환경 구축 </p>|<p align="left">- 룸 CRUD 기능<br/>- 룸 관련 제한 기능<br/>- 날씨 외부 API</p>|
 
 <br>
+### 📖API Document
+> API 문서는 다음의 링크에서 확인 가능합니다.
+26조 Stackoverflow 클론 코딩 api문서 확인하기(http://43.200.68.32:8080/swagger-ui.html)
 
 ### 🔍Functions
 >Member
