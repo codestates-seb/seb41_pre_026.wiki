@@ -14,14 +14,19 @@
 | 진희주  | ![image](https://user-images.githubusercontent.com/110888559/210197759-4f11cfb4-d883-4b7b-933b-fbab3f2218b4.png)  | 백엔드 | 전예린  | ![image](https://user-images.githubusercontent.com/110888559/210197772-1cd94ed5-b7d3-43ce-a651-d848218b2c3a.png)  | 프론트엔드 |
 | 김혜인  | ![image](https://user-images.githubusercontent.com/110888559/210197781-044a3b74-e1db-473a-a7ff-20441ce243c4.png)  | 백엔드 | 권해정  | 아들  | 프론트엔드 |
 
+<br>
+
 ### 기능
 
+<br>
 
 ### 사용자 매뉴얼
 
+<br>
 
 ### 개발자 매뉴얼
 
+<br>
 
 ### 📚사용된 기술
 
