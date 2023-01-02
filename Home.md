@@ -2,6 +2,8 @@
 
 > 코드스테이츠 SEB_41기 26조의 Stackoverflow clone coding입니다.
 
+![image](https://user-images.githubusercontent.com/110888559/210198630-4cc53f34-0df0-437e-b7cf-54a7282e843a.png)
+
 본 프로젝트는 Stackoverflow 서비스를 모방하여 만들었습니다.
 
 <br>
