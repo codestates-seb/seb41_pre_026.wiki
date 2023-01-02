@@ -1,4 +1,3 @@
-<h1> 🎥 team26 - 신스틸러 </h1>
 <div  align="center">
   <img width="40%" src=" " alt="">
 </div>
