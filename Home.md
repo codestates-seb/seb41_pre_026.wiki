@@ -1,5 +1,3 @@
-### 📂Project Information
-
 <h1> 🎥 team26 - 신스틸러 </h1>
 <div  align="center">
   <img width="40%" src=" " alt="">
@@ -11,6 +9,7 @@
 <h3 align="center"> StackOverflow Clone </h3>
 
 
+### 📂Project Information
 
 - **팀 명 :**  Team 신스틸러
 - **프로젝트 명 :** 스택오버플로우 클론코딩
