@@ -69,8 +69,6 @@
 
 >Member
 - 회원 가입
-![Stack Overflow - Where Developers Learn, Share,  Build Careers - Chrome 2023-01-03 00-06-43](https://user-images.githubusercontent.com/110888559/210249377-99da961a-7188-482b-abc6-fea35c2b0d51.gif)
-
 - 회원 정보 수정
 - 로그인
 - 마이페이지 조회
