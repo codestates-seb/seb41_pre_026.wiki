@@ -10,7 +10,7 @@
 <br>
 
 
-### 📂Project Information
+#### 📂Project Information
 
 <br>
 
@@ -25,7 +25,7 @@
 
 <br>
 
-### 👨‍👩‍👧‍👦 Team
+#### 👨‍👩‍👧‍👦 Team
 
 <br>
 
@@ -37,7 +37,7 @@
 
 <br>
 
-### 📊Database ERD
+#### 📊Database ERD
 
 <br>
 
@@ -51,7 +51,7 @@
 <br>
 
 
-### 📖API Document
+#### 📖API Document
 
 <br>
 
@@ -64,7 +64,7 @@
 
 <br>
 
-### 🔍Functions
+#### 🔍Functions
 
 <br>
 
@@ -96,7 +96,7 @@
 
 <br>
 
-### 📚Tech Stacks
+#### 📚Tech Stacks
 
 <br>
 
