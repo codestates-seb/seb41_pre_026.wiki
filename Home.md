@@ -1,8 +1,23 @@
 ### 📂Project Information
 
-> 코드스테이츠 SEB_41기 26조의 Stackoverflow clone coding입니다.
+<h1> 🎥 team26 - 신스틸러 </h1>
+<div  align="center">
+  <img width="40%" src=" " alt="">
+</div>
+<p align="center">
+  <img width="383" alt="스크린샷" src="https://user-images.githubusercontent.com/109403559/210197169-d2ebddb1-9ba5-4999-b759-63ce4349bc65.png"/>
+</p>
+</br>
+<h3 align="center"> StackOverflow Clone </h3>
 
-![image](https://user-images.githubusercontent.com/110888559/210198630-4cc53f34-0df0-437e-b7cf-54a7282e843a.png)
+
+
+- **팀 명 :**  Team 신스틸러
+- **프로젝트 명 :** 스택오버플로우 클론코딩
+- **프로젝트 기간 :** 2022.12.15 - 2022.01.02
+- **팀원 :** 김태현(팀장), 이민훈(부팀장), 진희주, 김혜인, 전예린, 권해정
+- **발표 문서 :** [💁🏻 사용자 요구사항 명세서 ](https://docs.google.com/spreadsheets/d/168JUeKaabCkAvCFBatJvYupZNaH3dFTM/edit?usp=sharing&ouid=109413448814502923968&rtpof=true&sd=true)
+- **배포 링크 :** [💁🏻 배포 링크 ](http://ec2-43-200-68-32.ap-northeast-2.compute.amazonaws.com:8080/)
 
 본 프로젝트는 Stackoverflow 서비스를 모방하여 만들었습니다.
 
@@ -16,6 +31,15 @@
 |<p align="left">- Question CRUD기능 <br/> - AWS(EC2,RDS) <br/> - 배포환경 구축 </p>|<p align="left">- 디자인 담당 <br/>- 기타 반응형 작업 </p>|<p align="left">- Answer CRUD 기능 <br/>- AWS(EC2,RDS)<br/> - 배포환경 구축 </p>|<p align="left"> <br/>- Member CRUD 기능 <br/> - JWT 적용 <br/>- AWS(EC2,RDS) <br/> - 배포환경 구축 </p>|<p align="left">- 룸 CRUD 기능<br/>- 룸 관련 제한 기능<br/>- 날씨 외부 API</p>|
 
 <br>
+### 📊Database ERD
+
+> 데이터 테이블은 다음과 같이 설정했습니다.
+
+![Untitled](https://user-images.githubusercontent.com/110888559/210211757-f987c4a5-30ad-48e5-92ba-af4791b7457b.png)
+
+현재는 vote테이블을 분리하지 않고 구현해 중복 투표가 가능합니다.
+회원의 중복투표를 막기 위해 설계한 question_vote, answer_vote 테이블은 구현 진행 중에 있습니다.
+
 
 ### 📖API Document
 
